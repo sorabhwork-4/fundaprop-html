@@ -1,0 +1,58 @@
+/**
+ * FundaProperty Design System Tokens
+ * Single Source of Truth extracted directly from live platform.
+ */
+
+:root {
+  /* Brand Color Palette */
+  --paper: #fbfcf8;
+  --ink: #132119;
+  --pine: #063d27;
+  --green: #049c04;
+  --mint: #e8f3e5;
+  --lime: #c9ff67;
+  --line: #cfdccc;
+  --soft: #697b6d;
+
+  /* Extended Semantic Colors */
+  --green-hover: #08c608;
+  --green-tagline: #0b9d12;
+  --buyers-bg: #f5f8f2;
+  --footer-bg: #edf8e6;
+  --white: #ffffff;
+  --black: #000000;
+
+  /* Typography Stacks */
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: Arial, Helvetica, sans-serif;
+  --mono: "Courier New", monospace;
+
+  /* Animation & Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.2s var(--ease);
+  --transition-normal: 0.35s var(--ease);
+  --transition-slow: 0.6s var(--ease);
+
+  /* Layout & Sizing */
+  --container-max-width: 1450px;
+  --container-padding: clamp(28px, 5.3vw, 78px);
+  --header-height: 110px;
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 16px;
+  --border-radius-pill: 9999px;
+
+  /* Elevation & Shadows */
+  --shadow-subtle: 0 2px 8px rgba(19, 33, 25, 0.05);
+  --shadow-card: 0 8px 24px rgba(19, 33, 25, 0.08);
+  --shadow-elevated: 0 16px 36px rgba(19, 33, 25, 0.12);
+  --shadow-glow-lime: 0 0 20px rgba(201, 255, 103, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0.01ms;
+    --transition-normal: 0.01ms;
+    --transition-slow: 0.01ms;
+  }
+}

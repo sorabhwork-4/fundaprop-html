@@ -1,0 +1,115 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "name": "FundaProperty Brand Color Palette",
+  "version": "1.0.0",
+  "description": "Authentic 'Green Field Journal' color token specification extracted from FundaProperty live site.",
+  "tokens": {
+    "pine": {
+      "variable": "--pine",
+      "hex": "#063d27",
+      "rgb": "rgb(6, 61, 39)",
+      "rgba": {
+        "solid": "rgba(6, 61, 39, 1.0)",
+        "overlay": "rgba(6, 61, 39, 0.75)",
+        "subtle": "rgba(6, 61, 39, 0.08)"
+      },
+      "hsl": "hsl(156, 82%, 13%)",
+      "name": "Deep Forest Pine",
+      "role": "High-authority background for tickers, Lenders copy cards, dark CTA sections, hero overlays, dark button states."
+    },
+    "green": {
+      "variable": "--green",
+      "hex": "#049c04",
+      "rgb": "rgb(4, 156, 4)",
+      "rgba": {
+        "solid": "rgba(4, 156, 4, 1.0)",
+        "hover": "rgba(8, 198, 8, 1.0)",
+        "tagline": "rgba(11, 157, 18, 1.0)",
+        "tint": "rgba(4, 156, 4, 0.12)"
+      },
+      "hsl": "hsl(120, 95%, 31%)",
+      "name": "Primary Brand Green",
+      "role": "Primary brand accent, solid action buttons, checkmarks, emphasized italics, active nav indicators, key metric numbers."
+    },
+    "lime": {
+      "variable": "--lime",
+      "hex": "#c9ff67",
+      "rgb": "rgb(201, 255, 103)",
+      "rgba": {
+        "solid": "rgba(201, 255, 103, 1.0)",
+        "glow": "rgba(201, 255, 103, 0.26)",
+        "badge": "rgba(201, 255, 103, 0.15)"
+      },
+      "hsl": "hsl(81, 100%, 70%)",
+      "name": "Vibrant Neon Lime Accent",
+      "role": "High-visibility badges, contrast labels, dark theme checkmarks, glowing halos, circular action highlights."
+    },
+    "mint": {
+      "variable": "--mint",
+      "hex": "#e8f3e5",
+      "rgb": "rgb(232, 243, 229)",
+      "rgba": {
+        "solid": "rgba(232, 243, 229, 1.0)",
+        "footer": "rgba(237, 248, 230, 1.0)"
+      },
+      "hsl": "hsl(108, 33%, 93%)",
+      "name": "Soft Mint Neutral",
+      "role": "Background for light feature spreads (Sellers section copy card), subtle container tints, footer background."
+    },
+    "paper": {
+      "variable": "--paper",
+      "hex": "#fbfcf8",
+      "rgb": "rgb(251, 252, 248)",
+      "rgba": {
+        "solid": "rgba(251, 252, 248, 1.0)",
+        "warm": "rgba(245, 248, 242, 1.0)"
+      },
+      "hsl": "hsl(75, 43%, 98%)",
+      "name": "Warm Editorial Off-White",
+      "role": "Global body background canvas, white card surfaces, image caption backgrounds."
+    },
+    "ink": {
+      "variable": "--ink",
+      "hex": "#132119",
+      "rgb": "rgb(19, 33, 25)",
+      "rgba": {
+        "solid": "rgba(19, 33, 25, 1.0)",
+        "alpha80": "rgba(19, 33, 25, 0.80)",
+        "alpha60": "rgba(19, 33, 25, 0.60)"
+      },
+      "hsl": "hsl(143, 27%, 10%)",
+      "name": "Deep Charcoal Ink",
+      "role": "Primary typography, 1px structural grid dividing lines, heavy borders, dark iconography."
+    },
+    "line": {
+      "variable": "--line",
+      "hex": "#cfdccc",
+      "rgb": "rgb(207, 220, 204)",
+      "rgba": {
+        "solid": "rgba(207, 220, 204, 1.0)"
+      },
+      "hsl": "hsl(110, 21%, 83%)",
+      "name": "Hairline Slate Border",
+      "role": "Dividers between checklist rows, subtle card strokes, accordion section boundaries."
+    },
+    "soft": {
+      "variable": "--soft",
+      "hex": "#697b6d",
+      "rgb": "rgb(105, 123, 109)",
+      "rgba": {
+        "solid": "rgba(105, 123, 109, 1.0)"
+      },
+      "hsl": "hsl(131, 8%, 45%)",
+      "name": "Muted Sage Grey",
+      "role": "Secondary subtitle copy, metadata date stamps, category tags, placeholder text."
+    }
+  },
+  "supporting": {
+    "white": "#ffffff",
+    "black": "#000000",
+    "hoverGreen": "#08c608",
+    "taglineGreen": "#0b9d12",
+    "buyersBackground": "#f5f8f2",
+    "footerBackground": "#edf8e6"
+  }
+}

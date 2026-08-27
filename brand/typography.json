@@ -1,0 +1,122 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "name": "FundaProperty Typography System",
+  "version": "1.0.0",
+  "fontFamilies": {
+    "serif": {
+      "variable": "--serif",
+      "stack": "Georgia, 'Times New Roman', serif",
+      "purpose": "Primary editorial display font for H1 hero titles, H2 section headings, and editorial badge stamps."
+    },
+    "sans": {
+      "variable": "--sans",
+      "stack": "Arial, Helvetica, sans-serif",
+      "purpose": "Clean, highly readable sans-serif for body paragraphs, benefit check items, navigation links, buttons, and form inputs."
+    },
+    "mono": {
+      "variable": "--mono",
+      "stack": "'Courier New', monospace",
+      "purpose": "Technical metadata, section eyebrows, issue number labels, ticker feed items, and numeric order stamps."
+    }
+  },
+  "scale": {
+    "heroH1": {
+      "fontFamily": "var(--serif)",
+      "fontWeight": 600,
+      "fontSize": {
+        "desktop": "clamp(56px, 6.1vw, 93px)",
+        "tablet": "clamp(50px, 7vw, 70px)",
+        "mobile": "55px"
+      },
+      "lineHeight": 0.89,
+      "letterSpacing": "-5px",
+      "letterSpacingMobile": "-3.5px",
+      "description": "High-impact editorial hero title."
+    },
+    "sectionH2": {
+      "fontFamily": "var(--serif)",
+      "fontWeight": 600,
+      "fontSize": {
+        "desktop": "clamp(48px, 5vw, 75px)",
+        "tablet": "48px",
+        "mobile": "54px"
+      },
+      "lineHeight": 0.87,
+      "letterSpacing": "-3px",
+      "letterSpacingMobile": "-2px",
+      "description": "Primary persona spread titles (Lenders, Sellers, Buyers)."
+    },
+    "heroTagline": {
+      "fontFamily": "var(--sans)",
+      "fontWeight": 700,
+      "fontSize": {
+        "desktop": "24px",
+        "tablet": "20px",
+        "mobile": "18px"
+      },
+      "lineHeight": 1.2,
+      "color": "var(--green)"
+    },
+    "bodyLarge": {
+      "fontFamily": "var(--sans)",
+      "fontWeight": 700,
+      "fontSize": {
+        "desktop": "19px",
+        "tablet": "16px",
+        "mobile": "13px"
+      },
+      "lineHeight": 1.65
+    },
+    "bodyRegular": {
+      "fontFamily": "var(--sans)",
+      "fontWeight": 400,
+      "fontSize": {
+        "desktop": "16px",
+        "tablet": "15px",
+        "mobile": "14px"
+      },
+      "lineHeight": 1.45
+    },
+    "benefitItem": {
+      "fontFamily": "var(--sans)",
+      "fontWeight": 600,
+      "fontSize": {
+        "desktop": "16px",
+        "tablet": "14px",
+        "mobile": "11px"
+      },
+      "lineHeight": 1.35
+    },
+    "eyebrow": {
+      "fontFamily": "var(--mono)",
+      "fontWeight": 700,
+      "fontSize": {
+        "desktop": "12px",
+        "tablet": "11px",
+        "mobile": "10px"
+      },
+      "lineHeight": 1.2,
+      "letterSpacing": "0.08em",
+      "textTransform": "uppercase"
+    },
+    "ticker": {
+      "fontFamily": "var(--mono)",
+      "fontWeight": 400,
+      "fontSize": "9px",
+      "lineHeight": 1.0,
+      "letterSpacing": "0.08em"
+    },
+    "button": {
+      "fontFamily": "var(--sans)",
+      "fontWeight": 800,
+      "fontSize": {
+        "desktop": "12px",
+        "tablet": "11px",
+        "mobile": "10px"
+      },
+      "lineHeight": 1.0,
+      "letterSpacing": "0.02em",
+      "textTransform": "uppercase"
+    }
+  }
+}

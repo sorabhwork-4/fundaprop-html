@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FundaProperty — How It Works — Where Real Estate Meets Capital</title>
+  <meta name="description" content="Where Real Estate Meets Capital. Connecting Sellers, Buyers, Investors, Brokers, Agents, and Lenders on one powerful platform." />
+  <link rel="icon" type="image/png" href="assets/brand/logos/icon.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION SYSTEM
+       ========================================================================== -->
+  <header class="site-header">
+    <!-- Top Live Network Feed Ticker -->
+    <div class="ticker-bar">
+      <div class="container">
+        <div class="ticker-wrapper">
+          <span class="ticker-badge">LIVE NETWORK FEED</span>
+          <div class="ticker-track">
+            <div class="ticker-item"><span class="accent">HOT LOAN LEADS:</span> Direct Access To Pre-Screened Borrowers</div>
+            <div class="ticker-item"><span class="accent">AI UNDERWRITING:</span> Property-Specific Financial Intelligence</div>
+            <div class="ticker-item"><span class="accent">0% LISTING FEES:</span> List Once, Syndicate Across 5 Major Social Platforms</div>
+            <div class="ticker-item"><span class="accent">CAPITAL ON DEMAND:</span> Thousands Of Private &amp; Hard Money Lenders Competing For Your Deals</div>
+            <div class="ticker-item"><span class="accent">TWO-TIER COMMISSIONS:</span> Earn 30% Direct + 10% Broker Override On Unlock Rewards</div>
+            <!-- Duplicated for seamless loop -->
+            <div class="ticker-item"><span class="accent">HOT LOAN LEADS:</span> Direct Access To Pre-Screened Borrowers</div>
+            <div class="ticker-item"><span class="accent">AI UNDERWRITING:</span> Property-Specific Financial Intelligence</div>
+            <div class="ticker-item"><span class="accent">0% LISTING FEES:</span> List Once, Syndicate Across 5 Major Social Platforms</div>
+            <div class="ticker-item"><span class="accent">CAPITAL ON DEMAND:</span> Thousands Of Private &amp; Hard Money Lenders Competing For Your Deals</div>
+            <div class="ticker-item"><span class="accent">TWO-TIER COMMISSIONS:</span> Earn 30% Direct + 10% Broker Override On Unlock Rewards</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Primary Navbar -->
+    <div class="container">
+      <nav class="navbar-primary" aria-label="Main Navigation">
+        <a href="index.html" class="brand-logo" title="FundaProperty Home">
+          <img src="assets/brand/logos/logo.png" alt="FundaProperty Logo" />
+        </a>
+
+        <!-- Desktop Navigation Links (8 links) -->
+        <ul class="nav-links">
+          <li><a href="how-it-works.html" class="nav-link active">How It Works</a></li>
+          <li><a href="index.html" class="nav-link">Marketplace</a></li>
+          <li><a href="#lenders" class="nav-link">Lenders</a></li>
+          <li><a href="brokers-agents.html" class="nav-link">Brokers/Agents</a></li>
+          <li><a href="tools.html" class="nav-link">Tools</a></li>
+          <li><a href="affiliates.html" class="nav-link">Affiliates</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li>
+            <button type="button" class="nav-link drawer-trigger" id="searchDrawerTrigger" aria-expanded="false">
+              <span>Advanced Search</span>
+              <span class="arrow-icon">▼</span>
+            </button>
+          </li>
+        </ul>
+
+        <!-- Right Side Nav Actions -->
+        <div class="nav-actions">
+          <button class="wallet-badge-btn" data-open-modal="walletModal" title="Open Token Wallet">
+            <img src="assets/icons/coins.svg" alt="Coins" />
+            <span><strong id="headerCoinBalance">175</strong> Coins</span>
+          </button>
+          <a href="logins.html" class="btn btn-outline btn-sm">Login</a>
+          <a href="login.html" class="btn btn-primary btn-sm">Get Started Free</a>
+          
+          <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Collapsible Advanced Search Filter Drawer (9 Fields) -->
+    <div class="search-drawer" id="searchDrawer">
+      <div class="container">
+        <div class="search-drawer-inner">
+          <div class="search-drawer-header">
+            <h3 class="search-drawer-title">Advanced Search Filters</h3>
+            <button type="button" class="btn btn-sm btn-outline" id="searchDrawerClose" style="padding: 4px 10px; font-size: 11px;">Close ✕</button>
+          </div>
+
+          <form id="advancedSearchForm" class="search-grid">
+            <!-- 1. Strategy -->
+            <div class="search-field">
+              <label for="filterStrategy">Investment Strategy</label>
+              <select id="filterStrategy">
+                <option value="All Strategies">All Strategies</option>
+                <option value="Fix & Flip">Fix &amp; Flip</option>
+                <option value="Buy & Hold (DSCR)">Buy &amp; Hold (DSCR)</option>
+                <option value="BRRRR">BRRRR</option>
+                <option value="Wholesale">Wholesale</option>
+                <option value="Bridge">Bridge</option>
+                <option value="Ground-up">Ground-up</option>
+              </select>
+            </div>
+
+            <!-- 2. Location -->
+            <div class="search-field">
+              <label for="filterLocation">Location</label>
+              <input type="text" id="filterLocation" placeholder="City, ST" />
+            </div>
+
+            <!-- 3. Property Type -->
+            <div class="search-field">
+              <label for="filterPropType">Property Type</label>
+              <select id="filterPropType">
+                <option value="All Property Types">All Property Types</option>
+                <option value="Single Family">Single Family</option>
+                <option value="Condo/Townhome">Condo/Townhome</option>
+                <option value="Multi-Family">Multi-Family</option>
+                <option value="Office">Office</option>
+                <option value="Retail">Retail</option>
+                <option value="Mixed Use">Mixed Use</option>
+                <option value="Industrial">Industrial</option>
+                <option value="Land">Land</option>
+                <option value="Portfolio">Portfolio</option>
+              </select>
+            </div>
+
+            <!-- 4. State -->
+            <div class="search-field">
+              <label for="filterState">State</label>
+              <select id="filterState">
+                <option value="All States">All States</option>
+                <option value="AL">AL</option><option value="AK">AK</option><option value="AZ">AZ</option><option value="AR">AR</option>
+                <option value="CA">CA</option><option value="CO">CO</option><option value="CT">CT</option><option value="DE">DE</option>
+                <option value="FL">FL</option><option value="GA">GA</option><option value="HI">HI</option><option value="ID">ID</option>
+                <option value="IL">IL</option><option value="IN">IN</option><option value="IA">IA</option><option value="KS">KS</option>
+                <option value="KY">KY</option><option value="LA">LA</option><option value="ME">ME</option><option value="MD">MD</option>
+                <option value="MA">MA</option><option value="MI">MI</option><option value="MN">MN</option><option value="MS">MS</option>
+                <option value="MO">MO</option><option value="MT">MT</option><option value="NE">NE</option><option value="NV">NV</option>
+                <option value="NH">NH</option><option value="NJ">NJ</option><option value="NM">NM</option><option value="NY">NY</option>
+                <option value="NC">NC</option><option value="ND">ND</option><option value="OH">OH</option><option value="OK">OK</option>
+                <option value="OR">OR</option><option value="PA">PA</option><option value="RI">RI</option><option value="SC">SC</option>
+                <option value="SD">SD</option><option value="TN">TN</option><option value="TX">TX</option><option value="UT">UT</option>
+                <option value="VT">VT</option><option value="VA">VA</option><option value="WA">WA</option><option value="WV">WV</option>
+                <option value="WI">WI</option><option value="WY">WY</option>
+              </select>
+            </div>
+
+            <!-- 5. County -->
+            <div class="search-field">
+              <label for="filterCounty">County</label>
+              <input type="text" id="filterCounty" placeholder="County (e.g., Philadelphia County)" />
+            </div>
+
+            <!-- 6. Min Price -->
+            <div class="search-field">
+              <label for="filterMinPrice">Min Price ($)</label>
+              <input type="number" id="filterMinPrice" placeholder="Min Price" />
+            </div>
+
+            <!-- 7. Max Price -->
+            <div class="search-field">
+              <label for="filterMaxPrice">Max Price ($)</label>
+              <input type="number" id="filterMaxPrice" placeholder="Max Price" />
+            </div>
+
+            <!-- 8. Bedrooms -->
+            <div class="search-field">
+              <label for="filterBeds">Bedrooms</label>
+              <select id="filterBeds">
+                <option value="Any Bedrooms">Any Bedrooms</option>
+                <option value="1+">1+</option>
+                <option value="2+">2+</option>
+                <option value="3+">3+</option>
+                <option value="4+">4+</option>
+                <option value="5+">5+</option>
+              </select>
+            </div>
+
+            <!-- 9. Bathrooms -->
+            <div class="search-field">
+              <label for="filterBaths">Bathrooms</label>
+              <select id="filterBaths">
+                <option value="Any Bathrooms">Any Bathrooms</option>
+                <option value="1+">1+</option>
+                <option value="2+">2+</option>
+                <option value="3+">3+</option>
+                <option value="4+">4+</option>
+              </select>
+            </div>
+
+            <!-- Submit Action Button -->
+            <div class="search-actions">
+              <button type="submit" class="btn btn-primary">
+                <img src="assets/icons/search.svg" alt="Search" style="width: 14px; height: 14px; filter: brightness(0) invert(1);" />
+                <span>Search Deals</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <a href="how-it-works.html" class="nav-link active">How It Works</a>
+      <a href="index.html" class="nav-link">Marketplace</a>
+      <a href="#lenders" class="nav-link">Lenders</a>
+      <a href="brokers-agents.html" class="nav-link">Brokers/Agents</a>
+      <a href="tools.html" class="nav-link">Tools</a>
+      <a href="affiliates.html" class="nav-link">Affiliates</a>
+      <a href="#faq" class="nav-link">FAQ</a>
+      
+      <div class="nav-actions-mobile">
+        <button class="wallet-badge-btn" data-open-modal="walletModal" style="justify-content: center;">
+          <img src="assets/icons/coins.svg" alt="Coins" />
+          <span><strong>175</strong> Coins in Wallet</span>
+        </button>
+        <a href="logins.html" class="btn btn-outline" style="width: 100%;">Login</a>
+        <a href="login.html" class="btn btn-primary" style="width: 100%;">Get Started Free</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION (Editorial 2-Column Split)
+         ========================================================================== -->
+    <section class="hero-editorial" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <!-- Left Column: Copy -->
+          <div class="hero-copy reveal-on-scroll">
+            <div class="eyebrow-badge">
+              <span class="badge-pulse"></span>
+              <span>Field note / 01 &bull; More places for good deals to go.</span>
+            </div>
+
+            <h1 class="hero-h1">
+              Where <em>Real Estate Meets Capital</em> Connecting
+            </h1>
+
+            <p class="hero-subheadline">
+              Sellers, Buyers, Investors, Brokers, Agents, And Lenders.
+            </p>
+
+            <div class="hero-callout">
+              All On One Powerful Platform.
+            </div>
+
+            <div class="hero-cta-group">
+              <button class="btn btn-outline btn-lg" data-open-modal="videoModal">
+                <img src="assets/icons/play.svg" alt="Play Video" style="width: 16px; height: 16px;" />
+                <span>Play Video →</span>
+              </button>
+              <a href="login.html" class="btn btn-primary btn-lg">
+                <span>Get Started Free</span>
+                <img src="assets/icons/arrow-right.svg" alt="Arrow" style="width: 14px; height: 14px; filter: brightness(0) invert(1);" />
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual & Editorial Quote -->
+          <div class="hero-visual reveal-on-scroll">
+            <div class="hero-visual-image-wrapper">
+              <img src="assets/images/hero-bg.webp" alt="Contemporary residential property" />
+              <div class="hero-visual-overlay">
+                <div class="editorial-quote-box">
+                  <div class="dropcap-quote">
+                    <span class="dropcap">A</span>
+                    <div>
+                      <p class="quote-text">Property is a people business. Make the network work for you.</p>
+                      <a href="#lenders" class="quote-cta">Find your place ⊙</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PERSONA PILLARS NAVIGATION BAR (Interactive Tab Selector)
+         ========================================================================== -->
+    <nav class="persona-nav-section" aria-label="Persona Navigation">
+      <div class="container">
+        <div class="persona-tabs-bar">
+          <button class="persona-tab-btn active" data-target="lenders">
+            <span>Lenders &amp; Capital Providers</span>
+            <span class="tab-count">13</span>
+          </button>
+          <button class="persona-tab-btn" data-target="sellers">
+            <span>Sellers &amp; Real Estate Agents</span>
+            <span class="tab-count">20</span>
+          </button>
+          <button class="persona-tab-btn" data-target="buyers">
+            <span>Buyers &amp; Real Estate Investors</span>
+            <span class="tab-count">11</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ==========================================================================
+         PERSONA SPREAD 1: LENDERS (13 Verbatim Benefits)
+         ========================================================================== -->
+    <section class="persona-spread spread-lenders" id="lenders">
+      <div class="container">
+        <div class="spread-grid">
+          <!-- Left Column: Visual Card -->
+          <div class="spread-image-card reveal-on-scroll">
+            <div class="spread-image-wrapper">
+              <img src="assets/images/lenders-bg.webp" alt="Property capital workspace" />
+              <div class="spread-badge-overlay">
+                <span>Capital, with context. →</span>
+                <img src="assets/icons/shield-check.svg" alt="Verified" style="width: 16px; height: 16px; filter: brightness(0) invert(1);" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Content & 13 Benefits -->
+          <div class="spread-content reveal-on-scroll">
+            <div class="eyebrow-badge">
+              <span class="badge-pulse"></span>
+              <span>LENDERS &amp; CAPITAL PROVIDERS</span>
+            </div>
+
+            <h2 class="spread-h2">Lenders</h2>
+
+            <p class="spread-intro">
+              Access verified high-intent loan requests, proprietary AI property underwriting data, and automated borrower matching without steep customer acquisition costs.
+            </p>
+
+            <ul class="benefits-list">
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Customer-Acquisition Engine For Lenders</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">High Intent Loan Leads</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Low Customer Acquisition Costs</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Connect With Borrowers Before Your Competitors</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">AI Property Specific Underwriting Data</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Automated Lending Matching System</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">High Conversion Rates</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Built-In Referral Network</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Build Your Buy Box</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Create Your Custom Profile</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Personal Fundaproperty Portfolio</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Track Your Offers</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Social Media Marketing Tools That Sync With Social Platforms - IG - Facebook - X - LinkedIn - YouTube.</span>
+              </li>
+            </ul>
+
+            <div class="spread-cta-box">
+              <a href="logins.html" class="btn btn-lime btn-lg">Join as a Lender</a>
+              <span class="spread-cta-subtext">Unlock high-intent borrower leads with tokens</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PERSONA SPREAD 2: SELLERS (20 Verbatim Benefits)
+         ========================================================================== -->
+    <section class="persona-spread spread-sellers" id="sellers">
+      <div class="container">
+        <div class="spread-grid">
+          <!-- Left Column: Content & 20 Benefits -->
+          <div class="spread-content reveal-on-scroll">
+            <div class="eyebrow-badge">
+              <span class="badge-pulse"></span>
+              <span>SELLERS &amp; REAL ESTATE AGENTS</span>
+            </div>
+
+            <h2 class="spread-h2">List Once. Market Everywhere. Connect Instantly Sell For Free</h2>
+
+            <p class="spread-intro">
+              For property sellers or agents, Fundaproperty offers a powerful value proposition. Combine free property exposure, social media distribution, direct buyer connections and financing access in one connected marketplace.
+            </p>
+
+            <ul class="benefits-list">
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">List Your Property For Free</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Sell On Your Own Or With An Agent</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">One Listing Creates An Entire Marketing Campaign</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">One-Click Social Media Distribution</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Custom Ads For Every Social Platform</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Fundaproperty Markets To Where Buyers Spend Time</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Turns Sellers Into Social Marketers</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Instant Buyer Connections</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Real-Time Buyer Inquiries</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Built-In Lead Generation</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Built-In E-Mail Marketing</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Personal Fundaproperty Portfolio</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Automatic Buyer Matching</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Financing Options For Sellers</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Stop Depending On One Advertising Channel</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Professional Marketing Without Agency Costs</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Easy Property Updates</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Manage All Buyers In Your Portfolio</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Seller-To-Buyer Direct Communication</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Property Marketing Continues 24/7</span>
+              </li>
+            </ul>
+
+            <div class="spread-cta-box">
+              <a href="login.html" class="btn btn-primary btn-lg">List Your Property For Free</a>
+              <span class="spread-cta-subtext">No agent fees, no commissions, no upfront costs</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual Card -->
+          <div class="spread-image-card reveal-on-scroll">
+            <div class="spread-image-wrapper">
+              <img src="assets/images/sellers-bg.webp" alt="Miniature home shared across the market" />
+              <div class="spread-badge-overlay mint-style">
+                <span>0% Listing Fee • Syndicate to 5 Channels</span>
+                <img src="assets/icons/shield-check.svg" alt="Syndicate" style="width: 16px; height: 16px;" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PERSONA SPREAD 3: BUYERS (11 Verbatim Benefits)
+         ========================================================================== -->
+    <section class="persona-spread spread-buyers" id="buyers">
+      <div class="container">
+        <div class="spread-grid">
+          <!-- Left Column: Visual Card -->
+          <div class="spread-image-card reveal-on-scroll">
+            <div class="spread-image-wrapper">
+              <img src="assets/images/buyers-bg.webp" alt="Capital routes arranged around a property" />
+              <div class="spread-badge-overlay">
+                <span>Reverse Marketplace Model</span>
+                <img src="assets/icons/shield-check.svg" alt="Verified" style="width: 16px; height: 16px; filter: brightness(0) invert(1);" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Content & 11 Benefits -->
+          <div class="spread-content reveal-on-scroll">
+            <div class="eyebrow-badge">
+              <span class="badge-pulse"></span>
+              <span>BUYERS &amp; REAL ESTATE INVESTORS</span>
+            </div>
+
+            <h2 class="spread-h2">Fund The Property. Now Let The Money Find You.</h2>
+
+            <p class="spread-intro">
+              Fundaproperty is extremely valuable because it reverses the traditional lending process. Instead of hunting down banks, brokers, private lenders and investors one by one, the buyer posts the opportunity once and lets capital providers come to them.
+            </p>
+
+            <ul class="benefits-list">
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Free To Request Funding</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">One Post Can Reach Many Capital Sources</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Lenders Compete To Do Business With You</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Negotiate Your Best Rate And Terms</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Faster Answers And Faster Approvals</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Access To Thousands Of Lenders</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Financially Matched To Your Property</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Multiple Financing Types</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Maintain Control Over Who You Connect With</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Create Your Personal Buyer Portfolio</span>
+              </li>
+              <li class="benefit-item">
+                <span class="benefit-icon"><img src="assets/icons/checkmark.svg" alt="Check" /></span>
+                <span class="benefit-text">Track Your Deals</span>
+              </li>
+            </ul>
+
+            <div class="spread-cta-box">
+              <a href="login.html" class="btn btn-primary btn-lg">Post a Funding Request Free</a>
+              <span class="spread-cta-subtext">Free submission • Lenders compete for your terms</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         MID-PAGE FREE TRAINING CTA BANNER
+         ========================================================================== -->
+    <aside class="training-banner reveal-on-scroll" id="training" aria-label="Free Real Estate Investor Training">
+      <div class="container">
+        <div class="training-banner-layout">
+          <div class="training-info">
+            <h3 class="training-headline">Free Training - Learn How to Invest</h3>
+            <p class="training-desc">
+              Master the art of finding, analyzing, and funding profitable real estate deals with our step-by-step masterclass and tools.
+            </p>
+            <div class="training-features-list">
+              <span class="training-feature-chip">✓ Comprehensive deal analysis frameworks</span>
+              <span class="training-feature-chip">✓ How to leverage private &amp; hard money capital</span>
+              <span class="training-feature-chip">✓ Step-by-step scaling strategies for investors</span>
+            </div>
+          </div>
+
+          <div class="training-action">
+            <a href="login.html" class="btn btn-white-outline btn-pill btn-lg">Learn How</a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ==========================================================================
+         PLATFORM ECONOMICS & TOKEN WALLET SECTION
+         ========================================================================== -->
+    <section class="economics-section" id="economics">
+      <div class="container">
+        <div class="section-header-center reveal-on-scroll">
+          <div class="eyebrow-badge">
+            <span class="badge-pulse"></span>
+            <span>PLATFORM ECONOMICS</span>
+          </div>
+          <h2 class="section-h2">Transparent Pricing &amp; Token Economics</h2>
+          <p class="section-subtext">
+            FundaProperty operates on a simple, fair model: $1/day listings and tokenized lead acquisition with zero percentage-based commissions on closed deals.
+          </p>
+        </div>
+
+        <!-- 3 Core Economic Metrics -->
+        <div class="economics-pillars-grid">
+          <div class="econ-card reveal-on-scroll">
+            <div class="econ-card-icon"><img src="assets/icons/coins.svg" alt="Coins" /></div>
+            <div class="econ-card-title">Property Listings</div>
+            <div class="econ-card-value">$1 <span style="font-size: 16px; font-weight: normal; color: var(--soft);">/ day</span></div>
+            <p class="econ-card-desc">List properties once and syndicate 24/7 across 5 major social channels. No hidden closing commissions.</p>
+          </div>
+
+          <div class="econ-card reveal-on-scroll">
+            <div class="econ-card-icon"><img src="assets/icons/shield-check.svg" alt="Tokens" /></div>
+            <div class="econ-card-title">Lead Unlocks</div>
+            <div class="econ-card-value">10 <span style="font-size: 16px; font-weight: normal; color: var(--soft);">Tokens ($200)</span></div>
+            <p class="econ-card-desc">1 token = $20 USD. Unlocking one deal automatically gives you complete access to all active borrower requests.</p>
+          </div>
+
+          <div class="econ-card reveal-on-scroll">
+            <div class="econ-card-icon"><img src="assets/icons/checkmark.svg" alt="Bonus" /></div>
+            <div class="econ-card-title">Lender Welcome Bonus</div>
+            <div class="econ-card-value">20 <span style="font-size: 16px; font-weight: normal; color: var(--soft);">Free Coins</span></div>
+            <p class="econ-card-desc">Receive 20 complimentary coins immediately upon finishing identity verification and disclosure review.</p>
+          </div>
+        </div>
+
+        <!-- 5-Tier Bundle Pricing Matrix -->
+        <div class="reveal-on-scroll">
+          <h3 class="font-serif" style="text-align: center; font-size: 24px; color: var(--pine); margin-bottom: 24px;">Token Bundle Packages</h3>
+          <div class="bundle-pricing-grid">
+            <!-- Tier 1 -->
+            <div class="bundle-card">
+              <span class="bundle-tokens">10 Tokens</span>
+              <span class="bundle-price">$200</span>
+              <span class="bundle-per-token">$20.00 / token</span>
+              <span class="bundle-discount">Standard Rate</span>
+              <button class="btn btn-outline btn-sm btn-buy-bundle" data-tokens="10" data-price="200" style="width: 100%; margin-top: 8px;">Buy Bundle</button>
+            </div>
+
+            <!-- Tier 2 (Popular) -->
+            <div class="bundle-card popular">
+              <span class="bundle-popular-badge">Most Popular</span>
+              <span class="bundle-tokens">20 Tokens</span>
+              <span class="bundle-price">$380</span>
+              <span class="bundle-per-token">$19.00 / token</span>
+              <span class="bundle-discount">Save 5%</span>
+              <button class="btn btn-primary btn-sm btn-buy-bundle" data-tokens="20" data-price="380" style="width: 100%; margin-top: 8px;">Buy Bundle</button>
+            </div>
+
+            <!-- Tier 3 -->
+            <div class="bundle-card">
+              <span class="bundle-tokens">50 Tokens</span>
+              <span class="bundle-price">$900</span>
+              <span class="bundle-per-token">$18.00 / token</span>
+              <span class="bundle-discount">Save 10%</span>
+              <button class="btn btn-outline btn-sm btn-buy-bundle" data-tokens="50" data-price="900" style="width: 100%; margin-top: 8px;">Buy Bundle</button>
+            </div>
+
+            <!-- Tier 4 -->
+            <div class="bundle-card">
+              <span class="bundle-tokens">100 Tokens</span>
+              <span class="bundle-price">$1,700</span>
+              <span class="bundle-per-token">$17.00 / token</span>
+              <span class="bundle-discount">Save 15%</span>
+              <button class="btn btn-outline btn-sm btn-buy-bundle" data-tokens="100" data-price="1700" style="width: 100%; margin-top: 8px;">Buy Bundle</button>
+            </div>
+
+            <!-- Tier 5 -->
+            <div class="bundle-card">
+              <span class="bundle-tokens">250 Tokens</span>
+              <span class="bundle-price">$4,000</span>
+              <span class="bundle-per-token">$16.00 / token</span>
+              <span class="bundle-discount">Save 20%</span>
+              <button class="btn btn-outline btn-sm btn-buy-bundle" data-tokens="250" data-price="4000" style="width: 100%; margin-top: 8px;">Buy Bundle</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Affiliate Two-Tier Breakdown Box -->
+        <div class="affiliate-breakdown-box reveal-on-scroll" id="affiliates">
+          <div class="affiliate-layout">
+            <div>
+              <div class="eyebrow-badge" style="background: rgba(4, 156, 4, 0.1); border-color: rgba(4, 156, 4, 0.2);">
+                <span class="badge-pulse"></span>
+                <span>PARTNER &amp; BROKER REVENUE SHARE</span>
+              </div>
+              <h3 class="font-serif" style="font-size: 28px; color: var(--pine); margin: 12px 0 10px;">Two-Tier Affiliate Commission Model</h3>
+              <p style="font-size: 14.5px; color: var(--ink-alpha80); line-height: 1.55;">
+                Every borrower profile you refer can be unlocked by up to 10 distinct lenders. Earn cumulative rewards every time any lender unlocks your referred borrower's details.
+              </p>
+            </div>
+
+            <div class="tier-badges-container">
+              <div class="tier-row">
+                <div class="tier-percent">30%</div>
+                <div class="tier-info">
+                  <span class="tier-title">Tier 1 Direct Commission</span>
+                  <span class="tier-desc">Earned on all direct borrower referrals whenever unlocked by lenders.</span>
+                </div>
+              </div>
+
+              <div class="tier-row">
+                <div class="tier-percent">10%</div>
+                <div class="tier-info">
+                  <span class="tier-title">Tier 2 Broker Override</span>
+                  <span class="tier-desc">Earned by brokers and team leaders on all deals referred by agents under them.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FAQ ACCORDION SECTION (Full 32 Verbatim Questions)
+         ========================================================================== -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="section-header-center reveal-on-scroll">
+          <div class="eyebrow-badge">
+            <span class="badge-pulse"></span>
+            <span>KNOWLEDGE BASE</span>
+          </div>
+          <h2 class="section-h2">Frequently Asked Questions</h2>
+          <p class="section-subtext">
+            Everything you need to know about the FundaProperty marketplace, funding requests, tokens, and verification policies.
+          </p>
+        </div>
+
+        <!-- 6 Category Filter Tabs -->
+        <div class="faq-categories reveal-on-scroll">
+          <button class="faq-cat-btn active" data-filter="all">All (32)</button>
+          <button class="faq-cat-btn" data-filter="general">General (4)</button>
+          <button class="faq-cat-btn" data-filter="funding-requests">Funding Requests (4)</button>
+          <button class="faq-cat-btn" data-filter="messaging-unlocks">Messaging &amp; Unlocks (6)</button>
+          <button class="faq-cat-btn" data-filter="lenders">Lenders &amp; Verification (9)</button>
+          <button class="faq-cat-btn" data-filter="tokens">Tokens &amp; Payments (6)</button>
+          <button class="faq-cat-btn" data-filter="affiliates">Two-Tier Affiliates (3)</button>
+        </div>
+
+        <!-- 32 FAQ Accordion Items -->
+        <div class="faq-accordion-list reveal-on-scroll">
+          <!-- 1. GENERAL (4 Qs) -->
+          <div class="faq-item" data-category="general">
+            <button class="faq-question" aria-expanded="false">
+              <span>What is FundaProperty?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>FundaProperty is a marketplace where real estate investors, lenders, and sellers connect directly. Borrowers post funding requests, lenders browse deals, and sellers list properties—all in one platform.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="general">
+            <button class="faq-question" aria-expanded="false">
+              <span>How does it work?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Borrowers fill out a short funding request form describing their deal. Lenders browse requests and can message borrowers (5 tokens), unlock full profiles (10 tokens total), or reveal phone numbers (15 tokens total). Both sides pay only $1/day to use the platform—no commissions on closed deals.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="general">
+            <button class="faq-question" aria-expanded="false">
+              <span>Who can use FundaProperty?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Investors, lenders, brokers, wholesalers, and property sellers. The site is built for real estate professionals who want to connect efficiently without middlemen.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="general">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is FundaProperty a lender?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. FundaProperty does not lend money or participate in the deals directly. It simply connects people looking for funding with those providing it.</p>
+            </div>
+          </div>
+
+          <!-- 2. FUNDING REQUESTS (4 Qs) -->
+          <div class="faq-item" data-category="funding-requests">
+            <button class="faq-question" aria-expanded="false">
+              <span>How many funding requests can I submit at once?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Borrowers are limited to 2 active funding requests at a time. This helps maintain quality, reduces market oversaturation, and ensures lenders see only serious opportunities. Once one of your requests expires or is completed, you can submit a new one.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="funding-requests">
+            <button class="faq-question" aria-expanded="false">
+              <span>What happens when a lender unlocks one of my deals?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>When a lender unlocks any one of your active funding requests, they automatically gain free access to all your other active deals. This transparency policy ensures lenders get complete visibility into your portfolio and encourages focused submissions.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="funding-requests">
+            <button class="faq-question" aria-expanded="false">
+              <span>Why do lenders see all my active requests after unlocking one?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Our multi-request transparency system builds trust. If a lender invests $200 to unlock your profile, they deserve to see your complete picture. This policy also incentivizes borrowers to submit only their best, most viable deals.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="funding-requests">
+            <button class="faq-question" aria-expanded="false">
+              <span>How long do funding requests stay active?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Funding requests expire after 30 days. You can renew them up to 3 times for free. After that, the request will be marked as expired and you'll need to submit a new one if you still need funding.</p>
+            </div>
+          </div>
+
+          <!-- 3. MESSAGING & UNLOCKS (6 Qs) -->
+          <div class="faq-item" data-category="messaging-unlocks">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I message a borrower before unlocking their lead?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! You can message a borrower for just 5 tokens before committing to a full lead unlock.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="messaging-unlocks">
+            <button class="faq-question" aria-expanded="false">
+              <span>What happens when I message a borrower?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>A secure chat opens inside the platform. Contact info stays hidden unless you unlock the lead.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="messaging-unlocks">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I unlock the phone number later?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. For 5 more tokens, you can unlock the borrower's phone and email inside the chat.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="messaging-unlocks">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are borrowers allowed to share their contact info in a message?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. Our system automatically filters out phone numbers, emails, and social handles to keep it fair.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="messaging-unlocks">
+            <button class="faq-question" aria-expanded="false">
+              <span>What if I just want to unlock the full lead right away?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>That's always available—just click 'Unlock Full Lead' and pay 10 tokens.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="messaging-unlocks">
+            <button class="faq-question" aria-expanded="false">
+              <span>How will I know if a borrower replied to my message?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Your dashboard and the deal card will show a 'Reply Received' badge.</p>
+            </div>
+          </div>
+
+          <!-- 4. LENDERS & VERIFICATION (9 Qs) -->
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you vet lenders?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>We use a tiered trust model. Anyone can register and upgrade to lender, but visibility and badges depend on verification: Verified / Professional Lender — license or business docs reviewed; higher visibility and a Verified badge. Private / Individual Lender — ID verification only; labeled Private Lender with ID Verified once complete. Borrowers can filter to view Verified lenders only.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I become a lender?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Click Unlock Lead or the 🪙 coin counter in the header. The Become a Lender wizard will guide you through: 1) Choose lender type, 2) Identity + disclosures (required), 3) (Optional) business docs for Verified status. Completing Step 2 grants 20 free coins (one-time).</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>What's the difference between Verified and Private lenders?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Verified/Professional lenders upload license or business documentation and receive a Verified badge and higher visibility. Private/Individual lenders complete ID verification only and are labeled Private Lender (with ID Verified when completed).</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do you guarantee funding?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. FundaProperty introduces borrowers and lenders. All lending decisions and transactions happen off-platform between independent parties.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do coins work?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Coins are used to unlock a borrower's full profile. New lenders receive 20 free coins after finishing identity + disclosures. Unlock costs (e.g., 10 coins) may vary by lead type. You can purchase bundles in your Wallet anytime.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I participate as an individual with personal capital?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Choose Private / Individual Lender during the upgrade flow. You'll complete identity verification and accept disclosures before unlocking leads.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>What protections are in place against bad actors?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>We require identity verification, mark profiles with ID Verified or Verified badges, and expose lender history signals over time (e.g., funded deals). Borrowers can filter to Verified only and report suspicious activity from any profile page.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are coins refundable?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Coin purchases are generally non-refundable once used. If a technical error occurs during unlock, contact support with the timestamp and lead ID for review.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="lenders">
+            <button class="faq-question" aria-expanded="false">
+              <span>Is this a lending platform or a broker?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Neither. We're a matchmaking marketplace. We don't broker, underwrite, escrow, or service loans. See our full Terms and Disclosures.</p>
+            </div>
+          </div>
+
+          <!-- 5. TOKENS & PAYMENTS (6 Qs) -->
+          <div class="faq-item" data-category="tokens">
+            <button class="faq-question" aria-expanded="false">
+              <span>What are tokens?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Tokens are FundaProperty's in-platform credits. 1 token = $20 value. Unlocking a lead costs 10 tokens ($200 value).</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="tokens">
+            <button class="faq-question" aria-expanded="false">
+              <span>How do I buy tokens?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Go to Account → Token Wallet and choose a bundle. We offer bulk discounts: 10 tokens = $200; 20 tokens = $380 (5% off); 50 tokens = $900 (10% off); 100 tokens = $1,700 (15% off); 250 tokens = $4,000 (20% off).</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="tokens">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do tokens expire?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>No. Tokens never expire while your account is active and in good standing.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="tokens">
+            <button class="faq-question" aria-expanded="false">
+              <span>What happens if I don't have enough tokens to unlock a lead?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>You'll be prompted to top up. If you enable Auto-Refill, we'll automatically purchase your last bundle when your balance drops below 10 tokens.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="tokens">
+            <button class="faq-question" aria-expanded="false">
+              <span>What does it cost to join?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Just $1/day for property listings. Lenders use coins to unlock full borrower profiles. New lenders get 20 free coins to start.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="tokens">
+            <button class="faq-question" aria-expanded="false">
+              <span>What's a 'hot lead'?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>A borrower who has completed their intake form and posted a live funding request. When a verified lender unlocks it using coins, they see full borrower and property details.</p>
+            </div>
+          </div>
+
+          <!-- 6. AFFILIATES (3 Qs) -->
+          <div class="faq-item" data-category="affiliates">
+            <button class="faq-question" aria-expanded="false">
+              <span>How does the affiliate program work?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Affiliates share a personal referral link or QR code. When a borrower signs up using their link and a lender unlocks that borrower's profile using coins, the affiliate earns a commission on the unlock (based on coin value and commission rate).</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="affiliates">
+            <button class="faq-question" aria-expanded="false">
+              <span>What if multiple affiliates touched the same borrower?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Each borrower profile can be unlocked by up to 10 different lenders. Every affiliate whose link led to a signup gets credit when their referred borrower is unlocked by any lender.</p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="affiliates">
+            <button class="faq-question" aria-expanded="false">
+              <span>What about brokers or team leaders?</span>
+              <span class="faq-icon-arrow">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>Brokers can invite their agents under them. The agent earns 30% commission on Tier 1 unlocks (their direct referrals) and the broker earns an additional 10% override on Tier 2 (the agent's referrals)—creating a two-tier structure with cumulative rewards.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       CONVERSION FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-concierge-banner">
+        <span class="concierge-tagline">REAL ESTATE FUNDING CONCIERGE SERVICE</span>
+      </div>
+
+      <div class="footer-grid">
+        <!-- Brand Info Column -->
+        <div class="footer-brand-col">
+          <a href="index.html" title="FundaProperty">
+            <img src="assets/brand/logos/logo.png" alt="FundaProperty Logo" />
+          </a>
+          <p class="footer-brand-desc">
+            Where Real Estate Meets Capital. Connecting Sellers, Buyers, Investors, Brokers, and Lenders on one institutional-grade platform.
+          </p>
+          <div style="font-size: 13px; color: var(--pine); font-weight: 700;">
+            Support: <a href="mailto:support@fundaproperty.com" style="color: var(--green); text-decoration: underline;">support@fundaproperty.com</a>
+          </div>
+        </div>
+
+        <!-- Col 1: Information -->
+        <div>
+          <h4 class="footer-col-title">Information</h4>
+          <ul class="footer-link-list">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="experts.html">Experts on Demand</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Policies & Updates -->
+        <div>
+          <h4 class="footer-col-title">Policies &amp; Updates</h4>
+          <ul class="footer-link-list">
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="news.html">News</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Support & Legal -->
+        <div>
+          <h4 class="footer-col-title">Support &amp; Legal</h4>
+          <ul class="footer-link-list">
+            <li><a href="terms.html">Terms &amp; Conditions</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="blog.html">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Connect With Us -->
+        <div>
+          <h4 class="footer-col-title">Connect With Us</h4>
+          <div class="footer-social-icons">
+            <a href="https://linkedin.com" class="social-btn" title="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+            </a>
+            <a href="https://instagram.com" class="social-btn" title="Instagram" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/instagram.svg" alt="Instagram" />
+            </a>
+            <a href="https://facebook.com" class="social-btn" title="Facebook" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/facebook.svg" alt="Facebook" />
+            </a>
+            <a href="https://youtube.com" class="social-btn" title="YouTube" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/youtube.svg" alt="YouTube" />
+            </a>
+            <a href="https://tiktok.com" class="social-btn" title="TikTok" target="_blank" rel="noopener noreferrer">
+              <img src="assets/icons/tiktok.svg" alt="TikTok" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Disclaimer & Copyright -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-row">
+          <span>&copy; 2026 FundaProperty. All rights reserved.</span>
+          <span>Single Source of Truth Verified &bull; Institutional Marketplace</span>
+        </div>
+        <p class="footer-disclaimer">
+          FundaProperty is a matchmaking platform connecting property owners and investors with capital providers. FundaProperty is not a direct lender, loan broker, underwriter, escrow agent, or loan servicer.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       FLOATING INTERACTIVE WIDGETS LAYER
+       ========================================================================== -->
+
+  <!-- 1. Ask Fundy AI Assistant Launcher & Popup -->
+  <button class="ask-fundy-launcher" id="askFundyLauncher" aria-label="Open Ask Fundy AI Assistant">
+    <img src="assets/icons/bot.svg" alt="Bot" />
+    <span>🤖 Ask Fundy AI</span>
+  </button>
+
+  <div class="chat-popup" id="askFundyPopup" role="dialog" aria-label="Ask Fundy AI Assistant Chat">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <img src="assets/icons/bot.svg" alt="Fundy" style="width: 20px; height: 20px; filter: brightness(0) invert(1);" />
+        <div>
+          <div class="chat-header-title">Ask Fundy - AI Assistant</div>
+          <div class="chat-header-subtitle">Knowledge Engine Active</div>
+        </div>
+      </div>
+      <button type="button" class="chat-close-btn" id="askFundyClose" aria-label="Close chat">✕</button>
+    </div>
+
+    <div class="chat-body" id="askFundyBody">
+      <div class="chat-msg bot">
+        Hi! I'm <strong>Fundy</strong>, your FundaProperty AI assistant. I'm here to help you understand our Two-Tier Affiliate Program, token economics, lender verification, or property listings. What would you like to know?
+      </div>
+      
+      <div class="chat-quick-chips">
+        <button type="button" class="quick-chip-btn" data-question="How does the two-tier commission structure work?">
+          💡 How does the two-tier commission structure work?
+        </button>
+        <button type="button" class="quick-chip-btn" data-question="What is a Hot Lead unlock?">
+          🔥 What is a Hot Lead unlock?
+        </button>
+        <button type="button" class="quick-chip-btn" data-question="How can I maximize my affiliate earnings?">
+          📈 How can I maximize my affiliate earnings?
+        </button>
+      </div>
+    </div>
+
+    <div class="chat-footer">
+      <input type="text" class="chat-input" id="askFundyInput" placeholder="Ask Fundy anything..." />
+      <button type="button" class="btn btn-sm chat-send-btn" id="askFundySend">Send</button>
+    </div>
+  </div>
+
+  <!-- 2. Dev Switcher Testing Dropdown (Bottom Left) -->
+  <button class="dev-switcher-launcher" id="devSwitcherLauncher" aria-label="Dev Account Switcher">
+    <img src="assets/icons/dev-switch.svg" alt="Dev" />
+    <span>Dev Switcher ▼</span>
+  </button>
+
+  <div class="dev-switcher-dropdown" id="devSwitcherDropdown" role="menu">
+    <div class="dev-dropdown-title">Switch Account (Dev Demo)</div>
+    
+    <div class="dev-account-option" data-role="Admin" data-name="James" role="menuitem">
+      <div class="dev-account-info">
+        <span class="dev-account-name">James</span>
+        <span class="dev-account-email">pmattera@insourcfs.com</span>
+      </div>
+      <span class="dev-badge">Admin</span>
+    </div>
+
+    <div class="dev-account-option" data-role="Lender" data-name="Anthony Caggino" role="menuitem">
+      <div class="dev-account-info">
+        <span class="dev-account-name">Anthony Caggino</span>
+        <span class="dev-account-email">acaggino@insourcefs.com</span>
+      </div>
+      <span class="dev-badge">Lender</span>
+    </div>
+
+    <div class="dev-account-option" data-role="Borrower" data-name="Pmattera" role="menuitem">
+      <div class="dev-account-info">
+        <span class="dev-account-name">Pmattera</span>
+        <span class="dev-account-email">pmattera@insourcefs.com</span>
+      </div>
+      <span class="dev-badge">Borrower</span>
+    </div>
+  </div>
+
+  <!-- 3. Video Modal Dialog -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-window wide">
+      <div class="modal-header">
+        <h3 class="modal-title" id="videoModalTitle">FundaProperty Platform Overview</h3>
+        <button type="button" class="modal-close" aria-label="Close video modal">✕</button>
+      </div>
+      <div class="modal-body" style="padding: 0;">
+        <div class="video-responsive-wrap">
+          <iframe id="videoIframe" src="" title="FundaProperty Video Overview" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Token & Coin Wallet Modal Dialog -->
+  <div class="modal-backdrop" id="walletModal" role="dialog" aria-modal="true" aria-labelledby="walletModalTitle">
+    <div class="modal-window wide">
+      <div class="modal-header">
+        <h3 class="modal-title" id="walletModalTitle">My Token Wallet &amp; Balances</h3>
+        <button type="button" class="modal-close" aria-label="Close wallet modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="wallet-balance-card">
+          <div>
+            <div style="font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.85;">Current Demo Balance</div>
+            <div class="wallet-balance-num"><span id="walletBalanceNumber">175</span> Coins</div>
+            <div style="font-size: 13px; opacity: 0.9;">1 Token = $20.00 USD Value &bull; 10 Tokens = 1 Lead Unlock</div>
+          </div>
+          <div>
+            <a href="login.html" class="btn btn-lime btn-sm">Upgrade to Verified</a>
+          </div>
+        </div>
+
+        <h4 class="font-serif" style="font-size: 18px; color: var(--pine); margin-bottom: 12px;">Token Utility &amp; Costs</h4>
+        <ul style="display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; color: var(--ink-alpha80); margin-bottom: 24px;">
+          <li>✓ <strong>Unlock Borrower Lead:</strong> 10 Tokens ($200 value) for full property data &amp; contact info</li>
+          <li>✓ <strong>Initiate Secure Chat:</strong> 5 Tokens</li>
+          <li>✓ <strong>Reveal Phone &amp; Email in Chat:</strong> 5 Tokens</li>
+          <li>✓ <strong>Listing Property:</strong> $1.00 USD / day with 5-channel syndication</li>
+        </ul>
+
+        <h4 class="font-serif" style="font-size: 18px; color: var(--pine); margin-bottom: 12px;">Recent Transaction Activity</h4>
+        <table class="ledger-table">
+          <thead>
+            <tr>
+              <th>Type</th>
+              <th>Description</th>
+              <th>Date</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span style="color: var(--green); font-weight: 700;">Purchase</span></td>
+              <td>20 token bundle top-up</td>
+              <td>2 days ago</td>
+              <td><strong style="color: var(--green);">+20 coins</strong></td>
+            </tr>
+            <tr>
+              <td><span style="color: var(--pine); font-weight: 700;">Unlock</span></td>
+              <td>Phone &amp; email unlock for funding request #1</td>
+              <td>1 month ago</td>
+              <td><strong style="color: #c0392b;">-5 coins</strong></td>
+            </tr>
+            <tr>
+              <td><span style="color: var(--pine); font-weight: 700;">Unlock</span></td>
+              <td>Full lead profile unlock for funding request #1</td>
+              <td>1 month ago</td>
+              <td><strong style="color: #c0392b;">-10 coins</strong></td>
+            </tr>
+            <tr>
+              <td><span style="color: var(--green); font-weight: 700;">Bonus</span></td>
+              <td>Welcome bonus for identity verification</td>
+              <td>1 month ago</td>
+              <td><strong style="color: var(--green);">+20 coins</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Primary Application Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
